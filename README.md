@@ -1,6 +1,6 @@
 ## Hi, I'm Josh 👋
 
-Member of Technical Staff @ [CloudCruise](https://cloudcruise.com/), building browser automation
+Member of Technical Staff @ [CloudCruise](https://cloudcruise.com/), building computer use
 infrastructure.
 
 Currently tinkering on
